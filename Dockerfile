@@ -6,7 +6,7 @@ FROM ghcr.io/valhalla/valhalla:latest AS builder
 WORKDIR /data
 
 # Full India extract (Geofabrik)
-ARG OSM_URL=https://download.geofabrik.de/asia/india/southern-zone-latest.osm.pbf
+ARG OSM_URL=https://download.geofabrik.de/asia/india-latest.osm.pbf
 
 RUN apt-get update && \
     apt-get install -y wget ca-certificates && \
